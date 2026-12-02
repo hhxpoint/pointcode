@@ -360,3 +360,12 @@ MIT License © 2026 [hhxpoint](https://github.com/hhxpoint)
 [开始使用](#-快速开始) · [报告问题](https://github.com/hhxpoint/pointcode/issues) · [提出建议](https://github.com/hhxpoint/pointcode/discussions)
 
 </div>
+
+<!-- project-chart:start -->
+
+## Commit History
+
+<a href="assets/commit-history.svg"><img src="assets/commit-history.svg" alt="Cumulative commit history of hhxpoint/pointcode" width="100%"></a>
+
+<sub>Cumulative commits · generated from git history on 2026-12-02</sub>
+<!-- project-chart:end -->
