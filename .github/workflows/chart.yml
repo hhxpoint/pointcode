@@ -1,0 +1,15 @@
+name: Refresh project chart
+
+on:
+  schedule:
+    - cron: "35 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    uses: hhxpoint/repo-charts/.github/workflows/refresh.yml@main
+    with:
+      kind: line
