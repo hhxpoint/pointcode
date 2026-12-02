@@ -347,6 +347,15 @@ source ~/.bashrc
 
 ---
 
+<!-- project-chart:start -->
+
+## Commit History
+
+<a href="assets/commit-history.svg"><img src="assets/commit-history.svg" alt="Cumulative commit history of hhxpoint/pointcode" width="100%"></a>
+
+<sub>Cumulative commits · generated from git history on 2026-12-02</sub>
+<!-- project-chart:end -->
+
 ## 📄 许可证
 
 MIT License © 2026 [hhxpoint](https://github.com/hhxpoint)
@@ -361,11 +370,3 @@ MIT License © 2026 [hhxpoint](https://github.com/hhxpoint)
 
 </div>
 
-<!-- project-chart:start -->
-
-## Commit History
-
-<a href="assets/commit-history.svg"><img src="assets/commit-history.svg" alt="Cumulative commit history of hhxpoint/pointcode" width="100%"></a>
-
-<sub>Cumulative commits · generated from git history on 2026-12-02</sub>
-<!-- project-chart:end -->
